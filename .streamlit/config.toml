@@ -1,0 +1,14 @@
+[theme]
+# You can customise these colours later for demo-ing
+primaryColor = "#2E86AB"          # Buttons, links, interactive elements
+backgroundColor = "#FFFFFF"        # Main background
+secondaryBackgroundColor = "#F5F7FA"  # Sidebar, expanders
+textColor = "#1A1A2E"             # Main text
+font = "sans serif"
+
+[server]
+headless = true
+port = 8501
+
+[browser]
+gatherUsageStats = false

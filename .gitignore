@@ -1,0 +1,48 @@
+# Environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Raw data (too large for git — downloaded via scripts)
+data/raw/
+
+# Intermediate pipeline outputs (reproducible via scripts)
+data/parsed_elements.json
+data/chunks.json
+data/chunks_enriched.json
+data/processed/
+
+# Evaluation run outputs (keep the report, exclude raw results)
+evaluation/eval_results_*.json
+evaluation/eval_summary_*.txt
+evaluation/red_team_results_*.json
+evaluation/red_team_summary_*.txt
+
+# Test output files (from manual testing)
+*.txt
+!requirements.txt
+
+# Stray PDFs and docs not part of the codebase
+*.pdf
+Old docs/
+WHOSIS_000001.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
